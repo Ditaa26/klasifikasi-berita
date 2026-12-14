@@ -2,7 +2,7 @@
 
 Project kelompok mata kuliah Kecerdasan Buatan (TIF701), Semester Gasal 2026-2027.
 Dosen pengampu: Donny Maulana, S.Kom., M.M.S.I.
-Kelompok: [nama kelompok] | Anggota: [nama dan NIM]
+Kelompok: 6 | Anggota: Dita Tiara Putri, Ifa Nurul Fauziah, Nur Laila, Suci Maolia
 
 Project ini membangun model neural network (Embedding, GRU, Dense) yang mengklasifikasikan
 **judul berita politik berbahasa Indonesia** menjadi hoaks atau fakta, lalu membandingkannya
