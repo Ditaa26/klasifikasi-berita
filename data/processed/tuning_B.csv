@@ -1,0 +1,2 @@
+nama,embed,units,dropout,lr,epoch_terbaik,epoch_total,val_loss,accuracy,precision,recall,f1,roc_auc
+default,100,64,0.3,0.001,1,4,0.1087,0.9632,0.952,0.8981,0.9243,0.9904

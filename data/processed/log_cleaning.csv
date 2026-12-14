@@ -1,0 +1,11 @@
+langkah,total,hoaks,fakta
+0. Data awal (RAW gabungan),31726,10384,21342
+1. Buang Title/FullText kosong,31326,10381,20945
+2. Saring TurnBackHoax: hanya tag hoaks,29721,8776,20945
+3. Buang tag label dan ciri sumber,29721,8776,20945
+"3b. Saring topik politik (kata kunci di judul, kedua kelas)",19850,1781,18069
+4a. Buang duplikat Url,19850,1781,18069
+4b. Buang duplikat isi berita,19848,1779,18069
+4c. Buang duplikat/ambigu judul,19827,1769,18058
+5. Buang teks < 3 kata,19823,1767,18056
+6. Kurangi fakta (maks 3x hoaks),7068,1767,5301

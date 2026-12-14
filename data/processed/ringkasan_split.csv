@@ -1,0 +1,4 @@
+split,n,hoaks,fakta,persen_hoaks
+train,4947,1237,3710,25.0
+val,1060,265,795,25.0
+test,1061,265,796,25.0

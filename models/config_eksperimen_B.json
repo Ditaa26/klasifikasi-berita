@@ -1,0 +1,25 @@
+{
+  "skenario": "B",
+  "threshold": 0.5,
+  "maxlen": 500,
+  "input_dim": 20000,
+  "konfigurasi_terpilih": {
+    "nama": "default",
+    "embed": 100,
+    "units": 64,
+    "dropout": 0.3,
+    "lr": 0.001
+  },
+  "batch_size": 64,
+  "epoch_maks": 20,
+  "patience": 3,
+  "seed": 42,
+  "tensorflow": "2.21.0",
+  "metrik_test_gru": {
+    "accuracy": 0.9557,
+    "precision": 0.9225,
+    "recall": 0.8981,
+    "f1": 0.9101,
+    "roc_auc": 0.9881
+  }
+}
